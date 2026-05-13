@@ -14,7 +14,6 @@ It includes NAT pool overload and PAT using a single public IP address.
 1. Build and configure the network topology.
 2. Configure NAT pool overload for multiple hosts.
 3. Configure PAT using the interface IP.
-4. Verify translations with `show ip nat translations` and `show ip nat statistics`.
 
 ## Addressing Table
 
@@ -28,6 +27,3 @@ It includes NAT pool overload and PAT using a single public IP address.
 | PC-B    | NIC       | 192.168.1.21    | 255.255.255.0     | 192.168.1.1     |
 | PC-C    | NIC       | 192.168.1.22    | 255.255.255.0     | 192.168.1.1     |
 
-## Files
-- `PAT-Config.pkt` → Cisco Packet Tracer lab file
-- `README.md` → Documentation
